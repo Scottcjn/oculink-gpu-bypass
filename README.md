@@ -304,3 +304,10 @@ Pull requests welcome! Please test on actual hardware before submitting.
 - [NVIDIA Tesla Driver Archive](https://www.nvidia.com/Download/index.aspx)
 - [CUDA Toolkit Archive](https://developer.nvidia.com/cuda-toolkit-archive)
 - [OCuLink SFF-8612 Specification](https://www.snia.org/technology-communities/sff/specifications)
+
+
+## 中文简介
+
+Elyan Labs 复古计算项目 - 为 PowerPC 和 SPARC 系统提供现代支持。
+
+Contributed by eelaine-wzw
