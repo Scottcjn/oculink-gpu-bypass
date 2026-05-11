@@ -288,7 +288,7 @@ Benchmark comparison (V100 via OCuLink x4 vs native x16):
 
 ## License
 
-MIT License - (c) 2025 Elyan Labs
+Apache License 2.0 - see [LICENSE](LICENSE) for the full terms.
 
 ## Contributing
 
